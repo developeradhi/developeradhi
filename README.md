@@ -162,7 +162,7 @@ const adarsh = {
     </td>
   </tr>
   <tr>
-    <td><strong>4 Professional Certifications & 9 Verified Skill Badges</strong></td>
+    <td><strong>19 Verified Certifications &amp; 9 Developer Badges</strong></td>
     <td>Verified Portfolio</td>
   </tr>
 </table>
@@ -176,7 +176,7 @@ const adarsh = {
 <div align="center">
 
 <img src="https://streak-stats.demolab.com/?user=developeradhi&theme=dark&hide_border=true&stroke=10B981&ring=10B981&fire=10B981&currStreakLabel=10B981&background=0D1117&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff" width="49%" />
-<img src="https://github-readme-stats-fast.vercel.app/api?username=developeradhi&show_icons=true&count_private=true&include_all_commits=true&number_format=long&hide=issues&show=reviews,prs_merged,prs_merged_percentage&theme=dark&hide_border=true&icon_color=10B981&title_color=10B981&bg_color=0D1117&text_color=ffffff" width="49%" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=developeradhi&show_icons=true&count_private=true&include_all_commits=true&number_format=long&cache_seconds=1800&v=2027&hide=issues&show=reviews,prs_merged,prs_merged_percentage&theme=dark&hide_border=true&icon_color=10B981&title_color=10B981&bg_color=0D1117&text_color=ffffff" width="49%" />
 
 <br/><br/>
 
@@ -190,9 +190,9 @@ const adarsh = {
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/developeradhi/developeradhi/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/developeradhi/developeradhi/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/developeradhi/developeradhi/output/github-contribution-grid-snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/developeradhi/developeradhi/output/github-contribution-grid-snake-dark.svg?v=2027">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/developeradhi/developeradhi/output/github-contribution-grid-snake.svg?v=2027">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/developeradhi/developeradhi/output/github-contribution-grid-snake-dark.svg?v=2027" width="100%">
 </picture>
 </div>
 
